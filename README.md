@@ -69,4 +69,4 @@ xpwave/
     ├── ui_main.h / .c       # WMP 11 GDI interface, album grid, seek/volume, mini-player
     └── main.c               # WinMain entry point
 ```
-decodes MP3, FLAC, and WAV. If your library contains AAC/M4A or Opus files, keep Transcoding set to MP3 192 kbps (recommended) or 128 kbps in Settings so Navidrome transcodes on the fly.
+
